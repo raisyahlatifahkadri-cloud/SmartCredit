@@ -1,4 +1,4 @@
-![SmartCredit banner] <img width="1280" height="400" alt="smartcredit_banner" src="https://github.com/user-attachments/assets/04fff727-61e7-40ac-85d2-a08f008c094f" />
+<img width="1280" height="400" alt="smartcredit_banner" src="https://github.com/user-attachments/assets/04fff727-61e7-40ac-85d2-a08f008c094f" />
 
 
 # SmartCredit – Credit Simulation and Financing Eligibility
